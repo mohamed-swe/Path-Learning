@@ -1,0 +1,324 @@
+{
+  "Alerts": [
+    [
+      "Update premium content backups before 20/11/2027",
+      "Mega Drive, subscriptions"
+    ]
+  ],
+  "Long Term": {
+    "00- Data Structures & Algorithms": {
+      "● By Author": {
+        "NeetCode": {
+          "Algorithms & Data Structures for Beginners": "https://drive.google.com/drive/folders/119UFZt8WYzbE1a1iuULjp-Z97krCulw1?usp=sharing",
+          "Advanced Algorithms": "https://drive.google.com/drive/folders/1_Me0W2PaCEVyiHbJBMqjjuZVP5AO68tf?usp=sharing"
+        },
+        "ZTM": {
+          "Data Structures + Algorithms": "https://www.udemy.com/course/master-the-coding-interview-data-structures-algorithms/"
+        }
+      }
+    },
+    "01- Networking": {
+      "Video Content": {
+        "Hussein Nasser": "https://www.udemy.com/course/fundamentals-of-networking-for-effective-backend-design/",
+        "PowerCert": "https://www.youtube.com/@PowerCertAnimatedVideos/playlists",
+        "Bogdan Stashchuk": "https://www.udemy.com/course/world-of-computer-networking/",
+        "Alton Teaches LLC": "https://www.udemy.com/course/introduction-to-computer-networks/"
+      }
+    },
+    "02- Databases": {
+      "🕮 Text Content": {
+        "Ahmed Alaa's repo": "https://github.com/AhmedAlaa23/cheat-sheets/tree/main/Databases",
+        "Educative": {
+          "DB Partitioning": "https://www.educative.io/courses/deep-dive-into-the-internals-of-the-database/what-is-partitioning-in-databases",
+          "DB Design Fundamentals": "https://www.educative.io/courses/database-design-fundamentals",
+          "Designing Data Intensive Applications Book": "https://drive.google.com/file/d/1vqMIHntbvjNyCrXNXilIL6DmAxtiiu31/view?usp=sharing"
+        }
+      },
+      "✍️ By Author": {
+        "Hussein Nasser": "https://www.udemy.com/course/database-engines-crash-course/",
+        "Mosh Hamedani": "https://mega.nz/folder/xVBinJoC#IQ0QzdSLL-lb7VVTY7XbSQ/folder/EABAiZxT",
+        "Neso Academy": {
+          "DBMS-1": "https://www.youtube.com/watch?v=OMwgGL3lHlI&list=PLBlnK6fEyqRiyryTrbKHX1Sh9luYI0dhX",
+          "DBMS-2": "https://www.youtube.com/watch?v=6Iu45VZGQDk&list=PLBlnK6fEyqRi_CUQ-FXxgzKQ1dwr_ZJWZ"
+        }
+      }
+    },
+    "03- DevOps (Infrastructure & Deployment)": {
+      "Text Content": {
+        "❤︎ Mumshad Mannambeth (pdf)": "https://www.udemy.com/user/mumshad-mannambeth/"
+      },
+      "By Author": {
+        "❤︎ Kodekloud": "https://kodekloud.com/",
+        "Algoexpert Infrastructure": "https://drive.google.com/drive/folders/1lU9NMoiciR5FJJA_PELOc9NAZRY7nspO?usp=sharing"
+      },
+      "By Topic": {
+        "Docker & Kubernetes": {
+          "Ahmed Elfakharany": {
+            "Docker": "https://www.udemy.com/course/docker-from-zero-to-hero-arabic/",
+            "kubernetes": "https://www.udemy.com/course/kubernetes-from-beginner-to-master-arabic/"
+          },
+          "Maximilian Schwarzmüller (pdf)": {
+            "Docker": "https://drive.google.com/file/d/1hr3UxI_6UrsXQPPSHFQBFi8JBb3RuklZ/view?usp=sharing",
+            "kubernetes": "https://drive.google.com/file/d/1yF3Aae72X9EZWHPTfxO6PQ_YCdu9J04F/view?usp=sharing"
+          },
+          "Lauro Fialho Müller (pdf)": {
+            "Docker & kubernetes": "https://drive.google.com/file/d/1nmmKetQFw4AGOWh7Xj1RUSzHHkOUWu_0/view?usp=sharing"
+          },
+          "Jannis Seemann (pdf)": {
+            "Docker & kubernetes": "https://drive.google.com/file/d/1B0gyRPXk2nqgKGA8tbcOtmzeaG0TYIAn/view?usp=sharing"
+          }
+        },
+        "Cloud Computing": {
+          "Aws-Devops-90": "https://cloudnativebasecamp.com/courses/aws-devops-90/",
+          "AWS Cloud Practitioner (CLF-C02)": "https://mega.nz/fm/6BlzUYAa"
+        },
+        "Tools": {
+          "Argocd": "",
+          "Graphana": ""
+        }
+      }
+    },
+    "04- Software Architecture & System Design (web + mobile)": {
+      "🕮 Text Content": {
+        "ByteByteGo": {
+          "Web": "https://bytebytego.com/courses/system-design-interview/foreword",
+          "Mobile": "https://bytebytego.com/courses/mobile-system-design-interview/introduction"
+        },
+        "Codemia": {
+          "System Design Fundamentals": "https://codemia.io/courses/system_design_fundamentals",
+          "Tackling System Design Interview Problems": "https://codemia.io/courses/tackling_system_design_interview_problems",
+          "System Design Problems": "https://codemia.io/system-design"
+        },
+        "Educative": {
+          "System Design": "https://www.educative.io/interview-prep/system-design?page=roadmap",
+          "The Complete Guide to System Design": "https://www.educative.io/guide/complete-guide-to-system-design",
+          "Grokking Modern System Design Interview": "https://www.educative.io/courses/grokking-the-system-design-interview"
+        }
+      },
+      "● By topic": {
+        "Distributed Systems and Microservices": {
+          "Memi Lavi": {
+            "Microservices Architecture - The Complete Guide": "https://www.udemy.com/course/microservices-architecture-the-complete-guide/",
+            "Microservices Security - The Complete Guide": "https://www.udemy.com/course/microservices-security-the-complete-guide/"
+          },
+          "Michael Pogrebinsky": {
+            "Distributed Systems & Cloud Computing with Java": "https://www.udemy.com/course/distributed-systems-cloud-computing-with-java/",
+            "The Complete Microservices & Event-Driven Architecture": "https://www.udemy.com/course/the-complete-microservices-event-driven-architecture/"
+          },
+          "Stephen Grider": {
+            "Microfrontends with React": "https://www.udemy.com/course/microfrontend-course/",
+            "Microservices with Node JS and React": "https://www.udemy.com/course/microservices-with-node-js-and-react/"
+          },
+          "Madan Reddy (pdf)": {
+            "Event Driven Microservices": "https://drive.google.com/file/d/1rYITSvZYF9Un2J6t1w3edWaP4maCCPkt/view?usp=sharing ",
+            "Master Microservices": "https://drive.google.com/file/d/1v_8K0nUy1z9shZhXypHfAoKV19KuaDIW/view?usp=sharing ",
+            "Microservice architecture image": "https://drive.google.com/file/d/1hFxHezV9Zx3Oq-BDIkgeb9CmHMB0_W8D/view?usp=sharing"
+          }
+        }
+      },
+      "● By Author": {
+        "NeetCode": {
+          "System Design for Beginners": "https://drive.google.com/drive/folders/1mQSB2WeOjpQej_FOTL2TukEWJhQpZ2tg?usp=sharing",
+          "System Design Interview": "https://drive.google.com/drive/folders/1YnDCL1vfQuu4FwQ8xThDqm5PxvqFYwi4?usp=sharing"
+        },
+        "Michael Pogrebinsky": {
+          "Software Architecture ": "https://www.udemy.com/course/software-architecture-design-of-modern-large-scale-systems/",
+          "Software Architecture - Practice Tests": "https://www.udemy.com/course/software-architecture-system-design-practice-tests/",
+          "Software Architecture - Case Studies": "https://www.udemy.com/course/software-architecture-system-design-practical-case-studies/"
+        },
+        "Memi Lavi": {
+          "Event Driven Architecture": "https://www.udemy.com/course/event-driven-architecture-the-complete-guide/",
+          "Software Architecture Security": "https://www.udemy.com/course/software-architecture-security-the-complete-guide/",
+          "The Complete Guide to Becoming a Software Architect": "https://www.udemy.com/course/the-complete-guide-to-becoming-a-software-architect/"
+        },
+        "Frank Kane": {
+          "Mastering the System Design Interview": "https://www.udemy.com/course/system-design-interview-prep/"
+        },
+        "Munawar Ali": {
+          "Master System Design & Software Architecture: Basic-Advanced": "https://www.udemy.com/course/master-software-architecture-system-design-for-developers/?couponCode=CP251118G4"
+        },
+        "Anurag Yadav": {
+          "Implementing Software Architecture of a Large-Scale System": "https://www.udemy.com/course/implementing-software-architecture/",
+          "Software Architecture & Technology of Large-Scale Systems": "https://www.udemy.com/course/developer-to-architect/"
+        },
+        "Fabian Hinsenkamp": {
+          "The BigTech System Design Interview Bootcamp": ""
+        }
+      }
+    },
+    "05- Software Design": {
+      "By Topic": {
+        "Design Principles": {
+          "SOLID": "principles.drawio"
+        },
+        "Object Oriented / Low level Design Interviews": {
+          "🕮 Text Content": {
+            "Bytebytego": "https://bytebytego.com/courses/object-oriented-design-interview/what-is-an-object-oriented-design-interview",
+            "Codemia": {
+              "Object Oriented Design Problems": "https://codemia.io/object-oriented-design"
+            }
+          },
+          "● By Author": {
+            "NeetCode": {
+              "Object-Oriented Design Patterns": "https://drive.google.com/drive/folders/12nTuKLundOW0KjxnSHnewmjGECdM2cmJ?usp=sharing",
+              "Object Oriented Design Interviews": "https://drive.google.com/drive/folders/1OdtHHunMQZouTe9hTBO78AqmNwc3ppuk?usp=sharing"
+            },
+            "Educative": {
+              "Low Level Design Interview Using OOD Principles": "https://www.educative.io/interview-prep/low-level-design-interview-using-ood-principles?page=roadmap"
+            },
+            "Github Repos": {
+              "Awesome Low Level Design": "https://github.com/ashishps1/awesome-low-level-design?tab=readme-ov-file"
+            }
+          }
+        },
+        "Design Patterns": {
+          "● By Author": {
+            "Mosh": {
+              "The Ultimate Design Patterns": "https://mega.nz/fm/bUcH2ThD"
+            },
+            "Mahmoud Youssef": {
+              "Ultimate Design Patterns": "https://www.udemy.com/course/ultimate-design-patterns/"
+            },
+            "Coffee Powered Crew": {
+              "Java Design Patterns & SOLID Design Principles": "https://www.udemy.com/course/design-patterns-in-java-concepts-hands-on-projects/"
+            }
+          }
+        },
+        "API Design": {
+          "🕮 Text Content": {
+            "Educative": {
+              "API Design": "https://www.educative.io/interview-prep/api-design?page=roadmap"
+            }
+          }
+        }
+      },
+      "Text Content": {
+        "": ""
+      }
+    },
+    "06- Programming Languages & Frameworks": {
+      "Java & Spring": {
+        "🕮 Text Content": {
+          "Madan Reddy": {
+            "Java 7 & Java 8": "https://drive.google.com/file/d/1j5GIvFBkp2blhY1-fslUrnjLA40c9L8Z/view?usp=sharing",
+            "Mastering Modern Java Programming Beginner to Pro": "https://drive.google.com/file/d/1Fn5BlX1ySJdAZ4wHlROacvPQF2uD64p2/view?usp=sharing",
+            "Master Microservices With Springboot": "https://drive.google.com/file/d/1v_8K0nUy1z9shZhXypHfAoKV19KuaDIW/view?usp=sharing",
+            "Spring Security 6 Zero to Master along with JWT,OAUTH2": "https://drive.google.com/file/d/1k1xdmEyOLrXvVbRUlhOdj99UNSAfvZu3/view?usp=sharing",
+            "Master Spring 6, Spring Boot 3, REST, JPA, Hibernate": "https://drive.google.com/file/d/1ZGAGFcl1xNGua0pU6JWNHPO9qBIpiWVi/view?usp=sharing"
+          },
+          "Guides": {
+            "Guide To Clear Spring-Boot Microservice Interview": "https://drive.google.com/file/d/15UOKfwC6BWoa7sg_7GB3n5JLf7dl3co8/view",
+            "Guide_To_Clear_Java_Developer_Interview": "https://drive.google.com/file/d/1Ng_G0siURXzUWAqjFHN1fWXlZvX9eIBt/view?usp=sharing"
+          }
+        },
+        "● By Author": {
+          "Navin Reddy": {
+            "Java For Beginner": "https://www.udemy.com/course/java-for-beginners-telusko/learn/",
+            "Java Spring Framework, Spring Boot, Spring AI - Gen AI": "https://www.udemy.com/course/spring-5-with-spring-boot-2/",
+            "Spring 6 & Spring Boot 3: AI, Security, Docker, Cloud": "https://www.udemy.com/course/spring-framework-boot/"
+          },
+          "Rayan Slim": {
+            "Learn Spring Boot & Build Web APIs": "https://www.udemy.com/course/the-complete-spring-boot-development-bootcamp/"
+          },
+          "Laur Spilca": {
+            "Spring Security Fundamentals": "https://www.youtube.com/playlist?list=PLEocw3gLFc8X_a8hGWGaBnSkPFJmbb8QP"
+          }
+        }
+      },
+      "JavaScript": {
+        "🕮 Text Content": {
+          "My Notes": ""
+        },
+        "● By Author": {
+          "Fireship": {
+            "Modern JavaScript Full Course": "https://drive.google.com/drive/folders/14Ckl-S6-3FfK4S952LtGi0HDTsmxOupK?usp=drive_link"
+          },
+          "frontendmasters": {
+            "Rethinking Asynchronous JavaScript": "https://frontendmasters.com/courses/rethinking-async-js/"
+          }
+        }
+      }
+    },
+    "07- Testing Types": {
+      "": ""
+    },
+    "08- Git & Github": {
+      "Git Commands": "https://drive.google.com/file/d/1lzFxkbWgRt680ud5Y3ANGLEUQwmatAqw/view?usp=sharing"
+    },
+    "09- Linux": {
+      "Linux Commands": "https://drive.google.com/file/d/1aDAwmqHdCliMvfwcjQ9IIG6HVpERNN0c/view?usp=sharing"
+    },
+    "10- Security (web + mobile)": {},
+    "11- Clean Coding and Refactoring": {
+      "Mosh": "https://mega.nz/fm/3IMmiJrL"
+    },
+    "12- General Backend Topics": {
+      "🖼️ Visual Content": {
+        "Bytebytego": "https://bytebytego.com/guides/",
+        "Educative": "https://www.educative.io/cheatsheets"
+      },
+      "🕮 Text Content": {
+        "Bytebytego - Articles": "https://blog.bytebytego.com/",
+        "Educative": {
+          "Mock Interviews": "https://www.educative.io/search?tab=mock+interviews",
+          "Courses": "https://www.educative.io/search?tab=courses",
+          "Newsletter": "https://www.educative.io/newsletter",
+          "Blogs": "https://www.educative.io/blog",
+          "Guides": "https://www.educative.io/guide"
+        },
+        "programiz - Progamming Languages": "programiz: https://www.programiz.com/"
+      },
+      "● By Author": {
+        "Hussein Nasser": {
+          "Fundamentals of Backend Engineering": "https://www.udemy.com/course/fundamentals-of-backend-communications-and-protocols/",
+          "Troubleshooting Backend Systems": "https://www.udemy.com/course/discovering-backend-bottlenecks-unlocking-peak-performance/",
+          "Fundamentals of Operating Systems": "https://www.udemy.com/course/fundamentals-of-operating-systems/",
+          "NGINX": "https://www.udemy.com/course/nginx-crash-course/"
+        },
+        "CrashCourse": {
+          "Crash Course Computer Science Preview": "https://www.youtube.com/watch?v=tpIctyqH29Q&list=PL8dPuuaLjXtNlUrzyH5r6jN9ulIgZBpdohttps://www.youtube.com/watch?v=iV-YqG70wbQ&list=PLSQl0a2vh4HD8wtmKZh0nKOsOvP1KYaNO"
+        },
+        "Khan Academy": {
+          "Internet 101": "https://www.youtube.com/watch?v=iV-YqG70wbQ&list=PLSQl0a2vh4HD8wtmKZh0nKOsOvP1KYaNO"
+        }
+      },
+      "● By Topic": {
+        "Monitoring": "",
+        "Logs": "",
+        "Miscellaneous": {
+          "Topics": [
+            "Encryption (symmetric vs. asymmetric, E2E encryption), Hashing, Encoding",
+            "2FA, MFA"
+          ],
+          "Link": ""
+        }
+      }
+    },
+    "13- Managerial Level": {
+      "From Engineer to Technical Manager: A Survival Guide [Frank Kane]": "https://www.udemy.com/course/from-engineer-to-technical-manager-a-survival-guide/"
+    }
+  },
+  "Daily": {
+    "Problem Solving (Data Strictures & ALgorithms)": {
+      "🕮 Text Content": {
+        "Bytebytego": "https://bytebytego.com/courses/coding-patterns/two-pointers/introduction-to-two-pointers"
+      },
+      "● By Author": {
+        "NeetCode": " https://www.youtube.com/@NeetCode/playlists",
+        "ZTM": {
+          "Big Tech (FAANG) Interviews": "https://www.udemy.com/course/master-the-coding-interview-big-tech-faang-interviews/"
+        },
+        "Stephen Grider": {
+          "The Coding Interview Bootcamp": "https://www.udemy.com/course/coding-interview-bootcamp-algorithms-and-data-structure/"
+        },
+        "Coderbyte - YouTube": {
+          "Home": "https://www.youtube.com/@CoderbyteDevelopers/playlists",
+          "Dynamic Programming": "https://www.youtube.com/watch?v=oBt53YbR9Kk&t=2518s"
+        },
+        "Inside Code - Udemy": {
+          "Home": "https://www.udemy.com/user/syph/"
+        }
+      }
+    }
+  }
+}
